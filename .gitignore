@@ -1,0 +1,7 @@
+.vs/
+.visualgdb/
+*.user
+build-cmake-verify/
+build/VisualGDB/
+build/obj/
+*.new

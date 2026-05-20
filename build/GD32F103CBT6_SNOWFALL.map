@@ -1,0 +1,1764 @@
+Archive member included to satisfy reference by file (symbol)
+
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_cos.o)
+                              C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306.o (cosf)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_sin.o)
+                              C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_main.o (sinf)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-kf_cos.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_cos.o) (__kernel_cosf)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-kf_sin.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_cos.o) (__kernel_sinf)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-ef_rem_pio2.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_cos.o) (__ieee754_rem_pio2f)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_fabs.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-ef_rem_pio2.o) (fabsf)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-kf_rem_pio2.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-ef_rem_pio2.o) (__kernel_rem_pio2f)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_scalbn.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-kf_rem_pio2.o) (scalbnf)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_floor.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-kf_rem_pio2.o) (floorf)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-exit.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o (exit)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-rand.o)
+                              C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_main.o (srand)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-exit.o) (__stdio_exit_handler)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fwalk.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o) (_fwalk_sglue)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o) (__sread)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memset.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o (memset)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-closer.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o) (_close_r)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-reent.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-closer.o) (errno)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-impure.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-rand.o) (_impure_ptr)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lseekr.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o) (_lseek_r)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-readr.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o) (_read_r)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-writer.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o) (_write_r)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-init.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o (__libc_init_array)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o) (__retarget_lock_init_recursive)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memcpy-stub.o)
+                              C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306.o (memcpy)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-assert.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-rand.o) (__assert_func)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-freer.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-reent.o) (_free_r)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-malloc.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-rand.o) (malloc)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mallocr.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o) (_malloc_r)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mlock.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-freer.o) (__malloc_lock)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fflush.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o) (_fflush_r)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fprintf.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-assert.o) (fiprintf)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-sbrkr.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mallocr.o) (_sbrk_r)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-abort.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-assert.o) (abort)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-nano-vfprintf.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fprintf.o) (_vfprintf_r)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-nano-vfprintf_i.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-nano-vfprintf.o) (_printf_i)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fvwrite.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-nano-vfprintf.o) (__sfvwrite_r)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-wbuf.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-nano-vfprintf.o) (__swbuf_r)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-wsetup.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-nano-vfprintf.o) (__swsetup_r)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memmove.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fvwrite.o) (memmove)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-signal.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-abort.o) (raise)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-signalr.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-signal.o) (_kill_r)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memchr-stub.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-nano-vfprintf.o) (memchr)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-reallocr.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fvwrite.o) (_realloc_r)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-makebuf.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-wsetup.o) (__smakebuf_r)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fstatr.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-makebuf.o) (_fstat_r)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-isattyr.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-makebuf.o) (_isatty_r)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-msizer.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-reallocr.o) (_malloc_usable_size_r)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(close.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-closer.o) (_close)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(fstat.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fstatr.o) (_fstat)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(getpid.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-signalr.o) (_getpid)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(isatty.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-isattyr.o) (_isatty)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(kill.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-signalr.o) (_kill)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(lseek.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lseekr.o) (_lseek)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(read.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-readr.o) (_read)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(sbrk.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-sbrkr.o) (_sbrk)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(write.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-writer.o) (_write)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(_exit.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-exit.o) (_exit)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a(_arm_mulsf3.o)
+                              C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_main.o (__aeabi_fmul)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a(_arm_addsubsf3.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_cos.o) (__aeabi_fsub)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a(_arm_muldivsf3.o)
+                              C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306.o (__aeabi_fdiv)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a(_arm_cmpsf2.o)
+                              C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-ef_rem_pio2.o) (__aeabi_fcmpeq)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a(_arm_fixsfsi.o)
+                              C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306.o (__aeabi_f2iz)
+C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a(_arm_fixunssfsi.o)
+                              C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_main.o (__aeabi_f2uiz)
+
+Discarded input sections
+
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp/crti.o
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp/crti.o
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp/crti.o
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp/crtbegin.o
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp/crtbegin.o
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp/crtbegin.o
+ .rodata.all_implied_fbits
+                0x00000000       0x24 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp/crtbegin.o
+ .data.__dso_handle
+                0x00000000        0x4 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp/crtbegin.o
+ .text          0x00000000       0x7c C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o
+ .ARM.extab     0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o
+ .ARM.exidx     0x00000000       0x10 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o
+ .debug_line_str
+                0x00000000       0xd2 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o
+ .ARM.attributes
+                0x00000000       0x1b C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o
+ .text          0x00000000        0x0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Startup_startup_gd32f103cbt6.o
+ .data          0x00000000        0x0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Startup_startup_gd32f103cbt6.o
+ .bss           0x00000000        0x0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Startup_startup_gd32f103cbt6.o
+ .text          0x00000000        0x0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_board.o
+ .data          0x00000000        0x0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_board.o
+ .bss           0x00000000        0x0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_board.o
+ .text          0x00000000        0x0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_main.o
+ .data          0x00000000        0x0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_main.o
+ .bss           0x00000000        0x0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_main.o
+ .text.Error_Handler
+                0x00000000        0x4 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_main.o
+ .text          0x00000000        0x0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306.o
+ .data          0x00000000        0x0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306.o
+ .bss           0x00000000        0x0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306.o
+ .text.ssd1306_Reset
+                0x00000000        0x2 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306.o
+ .text.ssd1306_FillBuffer
+                0x00000000       0x20 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306.o
+ .text.ssd1306_Polyline
+                0x00000000       0x2e C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306.o
+ .text.ssd1306_DrawArc
+                0x00000000      0x130 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306.o
+ .text.ssd1306_DrawArcWithRadiusLine
+                0x00000000      0x190 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306.o
+ .text.ssd1306_DrawCircle
+                0x00000000       0x90 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306.o
+ .text.ssd1306_FillCircle
+                0x00000000       0x8e C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306.o
+ .text.ssd1306_InvertRectangle
+                0x00000000       0xac C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306.o
+ .text.ssd1306_DrawBitmap
+                0x00000000       0x70 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306.o
+ .text.ssd1306_GetDisplayOn
+                0x00000000        0xc C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306.o
+ .text          0x00000000        0x0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306_fonts.o
+ .data          0x00000000        0x0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306_fonts.o
+ .bss           0x00000000        0x0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306_fonts.o
+ .rodata.Font_16x15
+                0x00000000        0xc C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306_fonts.o
+ .rodata.Font_16x24
+                0x00000000        0xc C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306_fonts.o
+ .rodata.Font_16x26
+                0x00000000        0xc C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306_fonts.o
+ .rodata.Font_11x18
+                0x00000000        0xc C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306_fonts.o
+ .rodata.Font_6x8
+                0x00000000        0xc C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306_fonts.o
+ .rodata.char_width
+                0x00000000       0x5f C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306_fonts.o
+ .rodata.Font16x15
+                0x00000000      0xb22 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306_fonts.o
+ .rodata.Font16x24
+                0x00000000     0x11d0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306_fonts.o
+ .rodata.Font6x8
+                0x00000000      0x5f0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306_fonts.o
+ .rodata.Font16x26
+                0x00000000     0x134c C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306_fonts.o
+ .rodata.Font11x18
+                0x00000000      0xd5c C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306_fonts.o
+ .text          0x00000000        0x0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_CMSIS_Device_GD_GD32F10x_Source_system_gd32f10x.o
+ .data          0x00000000        0x0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_CMSIS_Device_GD_GD32F10x_Source_system_gd32f10x.o
+ .bss           0x00000000        0x0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_CMSIS_Device_GD_GD32F10x_Source_system_gd32f10x.o
+ .text          0x00000000        0x0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_gpio.o
+ .data          0x00000000        0x0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_gpio.o
+ .bss           0x00000000        0x0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_gpio.o
+ .text.gpio_deinit
+                0x00000000       0xac C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_gpio.o
+ .text.gpio_afio_deinit
+                0x00000000       0x16 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_gpio.o
+ .text.gpio_bit_write
+                0x00000000        0xa C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_gpio.o
+ .text.gpio_port_write
+                0x00000000        0x4 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_gpio.o
+ .text.gpio_input_port_get
+                0x00000000        0x6 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_gpio.o
+ .text.gpio_output_bit_get
+                0x00000000        0xc C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_gpio.o
+ .text.gpio_output_port_get
+                0x00000000        0x6 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_gpio.o
+ .text.gpio_pin_remap_config
+                0x00000000       0x64 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_gpio.o
+ .text.gpio_exti_source_select
+                0x00000000       0x64 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_gpio.o
+ .text.gpio_event_output_config
+                0x00000000       0x18 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_gpio.o
+ .text.gpio_event_output_enable
+                0x00000000       0x10 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_gpio.o
+ .text.gpio_event_output_disable
+                0x00000000       0x10 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_gpio.o
+ .text.gpio_pin_lock
+                0x00000000       0x10 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_gpio.o
+ .text          0x00000000        0x0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_i2c.o
+ .data          0x00000000        0x0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_i2c.o
+ .bss           0x00000000        0x0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_i2c.o
+ .text.i2c_smbus_type_config
+                0x00000000       0x12 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_i2c.o
+ .text.i2c_ackpos_config
+                0x00000000       0x12 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_i2c.o
+ .text.i2c_dualaddr_enable
+                0x00000000        0xc C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_i2c.o
+ .text.i2c_dualaddr_disable
+                0x00000000        0xa C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_i2c.o
+ .text.i2c_dma_enable
+                0x00000000        0xc C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_i2c.o
+ .text.i2c_dma_last_transfer_config
+                0x00000000        0xc C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_i2c.o
+ .text.i2c_stretch_scl_low_config
+                0x00000000        0xc C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_i2c.o
+ .text.i2c_slave_response_to_gcall_config
+                0x00000000        0xc C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_i2c.o
+ .text.i2c_software_reset_config
+                0x00000000        0xc C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_i2c.o
+ .text.i2c_pec_enable
+                0x00000000        0xc C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_i2c.o
+ .text.i2c_pec_transfer_enable
+                0x00000000        0xc C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_i2c.o
+ .text.i2c_pec_value_get
+                0x00000000        0x8 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_i2c.o
+ .text.i2c_smbus_issue_alert
+                0x00000000        0xc C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_i2c.o
+ .text.i2c_smbus_arp_enable
+                0x00000000        0xc C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_i2c.o
+ .text.i2c_interrupt_enable
+                0x00000000       0x14 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_i2c.o
+ .text.i2c_interrupt_disable
+                0x00000000       0x16 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_i2c.o
+ .text.i2c_interrupt_flag_get
+                0x00000000       0x48 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_i2c.o
+ .text.i2c_interrupt_flag_clear
+                0x00000000       0x28 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_i2c.o
+ .text          0x00000000        0x0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_misc.o
+ .data          0x00000000        0x0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_misc.o
+ .bss           0x00000000        0x0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_misc.o
+ .text.nvic_irq_disable
+                0x00000000       0x18 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_misc.o
+ .text.system_lowpower_set
+                0x00000000       0x10 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_misc.o
+ .text.system_lowpower_reset
+                0x00000000       0x10 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_misc.o
+ .text.systick_clksource_set
+                0x00000000       0x16 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_misc.o
+ .text          0x00000000        0x0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_rcu.o
+ .data          0x00000000        0x0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_rcu.o
+ .bss           0x00000000        0x0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_rcu.o
+ .text.rcu_periph_clock_sleep_enable
+                0x00000000        0x4 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_rcu.o
+ .text.rcu_periph_clock_sleep_disable
+                0x00000000        0x4 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_rcu.o
+ .text.rcu_bkp_reset_enable
+                0x00000000       0x10 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_rcu.o
+ .text.rcu_bkp_reset_disable
+                0x00000000       0x10 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_rcu.o
+ .text.rcu_system_clock_source_config
+                0x00000000       0x14 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_rcu.o
+ .text.rcu_system_clock_source_get
+                0x00000000       0x10 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_rcu.o
+ .text.rcu_ahb_clock_config
+                0x00000000       0x14 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_rcu.o
+ .text.rcu_apb1_clock_config
+                0x00000000       0x14 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_rcu.o
+ .text.rcu_apb2_clock_config
+                0x00000000       0x14 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_rcu.o
+ .text.rcu_ckout0_config
+                0x00000000       0x14 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_rcu.o
+ .text.rcu_pll_config
+                0x00000000       0x18 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_rcu.o
+ .text.rcu_predv0_config
+                0x00000000       0x18 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_rcu.o
+ .text.rcu_adc_clock_config
+                0x00000000       0x3c C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_rcu.o
+ .text.rcu_usb_clock_config
+                0x00000000       0x14 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_rcu.o
+ .text.rcu_rtc_clock_config
+                0x00000000       0x14 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_rcu.o
+ .text.rcu_flag_get
+                0x00000000       0x1a C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_rcu.o
+ .text.rcu_all_reset_flag_clear
+                0x00000000       0x10 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_rcu.o
+ .text.rcu_interrupt_flag_get
+                0x00000000        0x4 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_rcu.o
+ .text.rcu_interrupt_flag_clear
+                0x00000000        0x4 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_rcu.o
+ .text.rcu_interrupt_enable
+                0x00000000        0x4 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_rcu.o
+ .text.rcu_interrupt_disable
+                0x00000000        0x4 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_rcu.o
+ .text.rcu_osci_stab_wait
+                0x00000000       0x90 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_rcu.o
+ .text.rcu_deinit
+                0x00000000       0x50 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_rcu.o
+ .text.rcu_osci_on
+                0x00000000        0x4 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_rcu.o
+ .text.rcu_osci_off
+                0x00000000        0x4 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_rcu.o
+ .text.rcu_osci_bypass_mode_enable
+                0x00000000       0x38 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_rcu.o
+ .text.rcu_osci_bypass_mode_disable
+                0x00000000       0x38 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_rcu.o
+ .text.rcu_hxtal_clock_monitor_enable
+                0x00000000       0x10 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_rcu.o
+ .text.rcu_hxtal_clock_monitor_disable
+                0x00000000       0x10 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_rcu.o
+ .text.rcu_irc8m_adjust_value_set
+                0x00000000       0x10 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_rcu.o
+ .text.rcu_deepsleep_voltage_set
+                0x00000000       0x10 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_rcu.o
+ .text          0x00000000        0x0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .data          0x00000000        0x0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .bss           0x00000000        0x0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_disable
+                0x00000000        0xa C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_auto_reload_shadow_enable
+                0x00000000        0xa C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_auto_reload_shadow_disable
+                0x00000000        0xa C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_update_event_enable
+                0x00000000        0xa C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_update_event_disable
+                0x00000000        0xa C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_counter_alignment
+                0x00000000       0x10 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_counter_up_direction
+                0x00000000        0xa C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_counter_down_direction
+                0x00000000        0xa C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_prescaler_config
+                0x00000000       0x10 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_repetition_value_config
+                0x00000000        0x4 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_autoreload_value_config
+                0x00000000        0x4 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_prescaler_read
+                0x00000000        0x6 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_single_pulse_mode_config
+                0x00000000       0x1a C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_update_source_config
+                0x00000000       0x1a C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_dma_enable
+                0x00000000        0x8 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_dma_disable
+                0x00000000        0xa C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_channel_dma_request_source_select
+                0x00000000       0x1a C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_dma_transfer_config
+                0x00000000       0x16 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_event_software_generate
+                0x00000000        0x8 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_break_struct_para_init
+                0x00000000       0x12 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_break_config
+                0x00000000       0x20 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_break_enable
+                0x00000000        0xa C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_break_disable
+                0x00000000        0xa C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_automatic_output_enable
+                0x00000000        0xa C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_automatic_output_disable
+                0x00000000        0xa C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_primary_output_config
+                0x00000000       0x12 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_channel_control_shadow_config
+                0x00000000       0x12 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_channel_control_shadow_update_config
+                0x00000000       0x18 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_channel_output_struct_para_init
+                0x00000000       0x10 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_channel_output_config
+                0x00000000      0x1e0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_channel_output_mode_config
+                0x00000000       0x4c C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_channel_output_pulse_value_config
+                0x00000000       0x1c C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_channel_output_shadow_config
+                0x00000000       0x4c C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_channel_output_fast_config
+                0x00000000       0x4c C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_channel_output_clear_config
+                0x00000000       0x4c C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_channel_output_polarity_config
+                0x00000000       0x4c C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_channel_complementary_output_polarity_config
+                0x00000000       0x3c C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_channel_output_state_config
+                0x00000000       0x4c C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_channel_complementary_output_state_config
+                0x00000000       0x3c C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_channel_capture_value_register_read
+                0x00000000       0x20 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_input_pwm_capture_config
+                0x00000000      0x136 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_hall_mode_config
+                0x00000000       0x1a C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_input_trigger_source_select
+                0x00000000       0x10 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_master_output_trigger_source_select
+                0x00000000       0x10 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_slave_mode_select
+                0x00000000       0x10 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_master_slave_mode_config
+                0x00000000       0x1a C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_external_trigger_config
+                0x00000000       0x1c C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_internal_clock_config
+                0x00000000        0xa C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_internal_trigger_as_external_clock_config
+                0x00000000       0x18 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_external_trigger_as_external_clock_config
+                0x00000000       0x98 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_external_clock_mode0_config
+                0x00000000       0x18 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_external_clock_mode1_config
+                0x00000000       0x10 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_external_clock_mode1_disable
+                0x00000000        0xa C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_interrupt_disable
+                0x00000000        0xa C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_flag_get
+                0x00000000        0xc C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text.timer_flag_clear
+                0x00000000        0x6 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_cos.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_cos.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_cos.o)
+ .text.cosf     0x00000000       0x64 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_cos.o)
+ .debug_frame   0x00000000       0x38 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_cos.o)
+ .ARM.attributes
+                0x00000000       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_cos.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_sin.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_sin.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_sin.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-kf_cos.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-kf_cos.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-kf_cos.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-kf_sin.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-kf_sin.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-kf_sin.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-ef_rem_pio2.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-ef_rem_pio2.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-ef_rem_pio2.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_fabs.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_fabs.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_fabs.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-kf_rem_pio2.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-kf_rem_pio2.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-kf_rem_pio2.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_scalbn.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_scalbn.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_scalbn.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_floor.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_floor.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_floor.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-exit.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-exit.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-exit.o)
+ .text.exit     0x00000000       0x24 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-exit.o)
+ .debug_frame   0x00000000       0x28 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-exit.o)
+ .ARM.attributes
+                0x00000000       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-exit.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-rand.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-rand.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-rand.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .text.__fp_lock
+                0x00000000       0x18 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .text.__fp_unlock
+                0x00000000       0x18 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .text.__sfp    0x00000000       0xa4 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .text.__fp_lock_all
+                0x00000000       0x1c C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .text.__fp_unlock_all
+                0x00000000       0x1c C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fwalk.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fwalk.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fwalk.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o)
+ .text.__seofread
+                0x00000000        0x4 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memset.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memset.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memset.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-closer.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-closer.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-closer.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-reent.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-reent.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-reent.o)
+ .text._reclaim_reent
+                0x00000000       0xbc C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-reent.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-impure.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-impure.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-impure.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lseekr.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lseekr.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lseekr.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-readr.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-readr.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-readr.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-writer.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-writer.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-writer.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-init.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-init.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-init.o)
+ .text.__libc_init_array
+                0x00000000       0x48 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-init.o)
+ .debug_frame   0x00000000       0x2c C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-init.o)
+ .ARM.attributes
+                0x00000000       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-init.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_init
+                0x00000000        0x2 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_close
+                0x00000000        0x2 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_close_recursive
+                0x00000000        0x2 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_acquire
+                0x00000000        0x2 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_try_acquire
+                0x00000000        0x4 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_try_acquire_recursive
+                0x00000000        0x4 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .text.__retarget_lock_release
+                0x00000000        0x2 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .bss.__lock___arc4random_mutex
+                0x00000000        0x1 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .bss.__lock___dd_hash_mutex
+                0x00000000        0x1 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .bss.__lock___tz_mutex
+                0x00000000        0x1 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .bss.__lock___env_recursive_mutex
+                0x00000000        0x1 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .bss.__lock___at_quick_exit_mutex
+                0x00000000        0x1 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .bss.__lock___atexit_recursive_mutex
+                0x00000000        0x1 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memcpy-stub.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memcpy-stub.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memcpy-stub.o)
+ .text.memcpy   0x00000000       0x1c C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memcpy-stub.o)
+ .debug_frame   0x00000000       0x28 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memcpy-stub.o)
+ .ARM.attributes
+                0x00000000       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memcpy-stub.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-assert.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-assert.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-assert.o)
+ .text.__assert
+                0x00000000        0xa C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-assert.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-freer.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-freer.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-freer.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-malloc.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-malloc.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-malloc.o)
+ .text.free     0x00000000       0x10 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-malloc.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mallocr.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mallocr.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mallocr.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mlock.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mlock.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mlock.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fflush.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fflush.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fflush.o)
+ .text.fflush   0x00000000       0x28 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fflush.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fprintf.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fprintf.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fprintf.o)
+ .text._fprintf_r
+                0x00000000       0x1a C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fprintf.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-sbrkr.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-sbrkr.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-sbrkr.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-abort.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-abort.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-abort.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-nano-vfprintf.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-nano-vfprintf.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-nano-vfprintf.o)
+ .text.__sprint_r
+                0x00000000       0x1a C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-nano-vfprintf.o)
+ .text.vfprintf
+                0x00000000       0x14 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-nano-vfprintf.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-nano-vfprintf_i.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-nano-vfprintf_i.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-nano-vfprintf_i.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fvwrite.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fvwrite.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fvwrite.o)
+ .text.__sfvwrite_r
+                0x00000000      0x2a0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fvwrite.o)
+ .debug_frame   0x00000000       0x3c C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fvwrite.o)
+ .ARM.attributes
+                0x00000000       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fvwrite.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-wbuf.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-wbuf.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-wbuf.o)
+ .text.__swbuf  0x00000000       0x10 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-wbuf.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-wsetup.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-wsetup.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-wsetup.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memmove.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memmove.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memmove.o)
+ .text.memmove  0x00000000       0x32 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memmove.o)
+ .debug_frame   0x00000000       0x28 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memmove.o)
+ .ARM.attributes
+                0x00000000       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memmove.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-signal.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-signal.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-signal.o)
+ .text._init_signal_r
+                0x00000000       0x28 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-signal.o)
+ .text._signal_r
+                0x00000000       0x30 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-signal.o)
+ .text.__sigtramp_r
+                0x00000000       0x48 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-signal.o)
+ .text.signal   0x00000000       0x10 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-signal.o)
+ .text._init_signal
+                0x00000000        0xc C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-signal.o)
+ .text.__sigtramp
+                0x00000000       0x10 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-signal.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-signalr.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-signalr.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-signalr.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memchr-stub.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memchr-stub.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memchr-stub.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-reallocr.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-reallocr.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-reallocr.o)
+ .text._realloc_r
+                0x00000000       0x5c C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-reallocr.o)
+ .debug_frame   0x00000000       0x3c C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-reallocr.o)
+ .ARM.attributes
+                0x00000000       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-reallocr.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-makebuf.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-makebuf.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-makebuf.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fstatr.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fstatr.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fstatr.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-isattyr.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-isattyr.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-isattyr.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-msizer.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-msizer.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-msizer.o)
+ .text._malloc_usable_size_r
+                0x00000000       0x10 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-msizer.o)
+ .debug_frame   0x00000000       0x20 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-msizer.o)
+ .ARM.attributes
+                0x00000000       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-msizer.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(close.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(close.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(close.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(fstat.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(fstat.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(fstat.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(getpid.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(getpid.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(getpid.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(isatty.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(isatty.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(isatty.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(kill.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(kill.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(kill.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(lseek.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(lseek.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(lseek.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(read.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(read.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(read.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(sbrk.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(sbrk.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(sbrk.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(write.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(write.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(write.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(_exit.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(_exit.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(_exit.o)
+ .text          0x00000000      0x168 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a(_arm_mulsf3.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a(_arm_mulsf3.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a(_arm_mulsf3.o)
+ .debug_line_str
+                0x00000000       0xca C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a(_arm_mulsf3.o)
+ .debug_frame   0x00000000       0x24 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a(_arm_mulsf3.o)
+ .ARM.attributes
+                0x00000000       0x1d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a(_arm_mulsf3.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a(_arm_addsubsf3.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a(_arm_addsubsf3.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a(_arm_muldivsf3.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a(_arm_muldivsf3.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a(_arm_cmpsf2.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a(_arm_cmpsf2.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a(_arm_fixsfsi.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a(_arm_fixsfsi.o)
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a(_arm_fixunssfsi.o)
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a(_arm_fixunssfsi.o)
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp/crtend.o
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp/crtend.o
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp/crtend.o
+ .rodata.all_implied_fbits
+                0x00000000       0x24 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp/crtend.o
+ .eh_frame      0x00000000        0x4 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp/crtend.o
+ .text          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp/crtn.o
+ .data          0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp/crtn.o
+ .bss           0x00000000        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp/crtn.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x08000000         0x00020000         xr
+RAM              0x20000000         0x00005000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp/crti.o
+LOAD C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp/crtbegin.o
+LOAD C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/crt0.o
+LOAD C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Startup_startup_gd32f103cbt6.o
+LOAD C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_board.o
+LOAD C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_main.o
+LOAD C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306.o
+LOAD C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306_fonts.o
+LOAD C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_CMSIS_Device_GD_GD32F10x_Source_system_gd32f10x.o
+LOAD C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_gpio.o
+LOAD C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_i2c.o
+LOAD C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_misc.o
+LOAD C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_rcu.o
+LOAD C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+LOAD C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a
+LOAD C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a
+LOAD C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a
+START GROUP
+LOAD C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a
+LOAD C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a
+END GROUP
+START GROUP
+LOAD C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a
+LOAD C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a
+LOAD C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a
+END GROUP
+START GROUP
+LOAD C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a
+LOAD C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a
+LOAD C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a
+END GROUP
+LOAD C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp/crtend.o
+LOAD C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp/crtn.o
+                0x20005000                        _estack = (ORIGIN (RAM) + LENGTH (RAM))
+                0x00000200                        _Min_Heap_Size = 0x200
+                0x00000400                        _Min_Stack_Size = 0x400
+
+.isr_vector     0x08000000       0xec
+                0x08000000                        . = ALIGN (0x4)
+ *(.isr_vector)
+ .isr_vector    0x08000000       0xec C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Startup_startup_gd32f103cbt6.o
+                0x08000000                g_pfnVectors
+                0x080000ec                        . = ALIGN (0x4)
+
+.text           0x080000ec     0x3fd0
+                0x080000ec                        . = ALIGN (0x4)
+ *(.text)
+ .text          0x080000ec      0x21c C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a(_arm_addsubsf3.o)
+                0x080000ec                __aeabi_frsub
+                0x080000f4                __subsf3
+                0x080000f4                __aeabi_fsub
+                0x080000f8                __aeabi_fadd
+                0x080000f8                __addsf3
+                0x08000258                __aeabi_ui2f
+                0x08000258                __floatunsisf
+                0x08000260                __aeabi_i2f
+                0x08000260                __floatsisf
+                0x0800027c                __aeabi_ul2f
+                0x0800027c                __floatundisf
+                0x0800028c                __aeabi_l2f
+                0x0800028c                __floatdisf
+ .text          0x08000308      0x2a0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a(_arm_muldivsf3.o)
+                0x08000308                __mulsf3
+                0x08000308                __aeabi_fmul
+                0x08000470                __aeabi_fdiv
+                0x08000470                __divsf3
+ .text          0x080005a8       0xec C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a(_arm_cmpsf2.o)
+                0x080005a8                __gesf2
+                0x080005a8                __gtsf2
+                0x080005b0                __lesf2
+                0x080005b0                __ltsf2
+                0x080005b8                __nesf2
+                0x080005b8                __eqsf2
+                0x080005b8                __cmpsf2
+                0x08000618                __aeabi_cfrcmple
+                0x08000620                __aeabi_cfcmpeq
+                0x08000620                __aeabi_cfcmple
+                0x08000630                __aeabi_fcmpeq
+                0x08000644                __aeabi_fcmplt
+                0x08000658                __aeabi_fcmple
+                0x0800066c                __aeabi_fcmpge
+                0x08000680                __aeabi_fcmpgt
+ .text          0x08000694       0x4c C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a(_arm_fixsfsi.o)
+                0x08000694                __aeabi_f2iz
+                0x08000694                __fixsfsi
+ .text          0x080006e0       0x40 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a(_arm_fixunssfsi.o)
+                0x080006e0                __fixunssfsi
+                0x080006e0                __aeabi_f2uiz
+ *(.text*)
+ .text.deregister_tm_clones
+                0x08000720       0x1c C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp/crtbegin.o
+ .text.register_tm_clones
+                0x0800073c       0x24 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp/crtbegin.o
+ .text.__do_global_dtors_aux
+                0x08000760       0x28 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp/crtbegin.o
+ .text.frame_dummy
+                0x08000788       0x24 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp/crtbegin.o
+ .text.Default_Handler
+                0x080007ac        0x2 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Startup_startup_gd32f103cbt6.o
+                0x080007ac                RTC_Alarm_IRQHandler
+                0x080007ac                EXTI2_IRQHandler
+                0x080007ac                DebugMon_Handler
+                0x080007ac                LVD_IRQHandler
+                0x080007ac                TIMER0_BRK_IRQHandler
+                0x080007ac                HardFault_Handler
+                0x080007ac                ADC0_1_IRQHandler
+                0x080007ac                TIMER0_UP_IRQHandler
+                0x080007ac                PendSV_Handler
+                0x080007ac                NMI_Handler
+                0x080007ac                EXTI3_IRQHandler
+                0x080007ac                TIMER3_IRQHandler
+                0x080007ac                DMA0_Channel6_IRQHandler
+                0x080007ac                I2C0_EV_IRQHandler
+                0x080007ac                EXTI0_IRQHandler
+                0x080007ac                UsageFault_Handler
+                0x080007ac                SPI1_IRQHandler
+                0x080007ac                DMA0_Channel0_IRQHandler
+                0x080007ac                TAMPER_IRQHandler
+                0x080007ac                DMA0_Channel3_IRQHandler
+                0x080007ac                I2C0_ER_IRQHandler
+                0x080007ac                RTC_IRQHandler
+                0x080007ac                DMA0_Channel2_IRQHandler
+                0x080007ac                USART0_IRQHandler
+                0x080007ac                TIMER1_IRQHandler
+                0x080007ac                TIMER0_TRG_CMT_IRQHandler
+                0x080007ac                I2C1_EV_IRQHandler
+                0x080007ac                EXTI10_15_IRQHandler
+                0x080007ac                Default_Handler
+                0x080007ac                WWDGT_IRQHandler
+                0x080007ac                MemManage_Handler
+                0x080007ac                USBD_WKUP_IRQHandler
+                0x080007ac                SVC_Handler
+                0x080007ac                RCU_CTC_IRQHandler
+                0x080007ac                EXTI4_IRQHandler
+                0x080007ac                USBD_HP_CAN0_TX_IRQHandler
+                0x080007ac                CAN0_RX1_IRQHandler
+                0x080007ac                DMA0_Channel5_IRQHandler
+                0x080007ac                EXTI5_9_IRQHandler
+                0x080007ac                DMA0_Channel1_IRQHandler
+                0x080007ac                TIMER0_Channel_IRQHandler
+                0x080007ac                EXTI1_IRQHandler
+                0x080007ac                SPI0_IRQHandler
+                0x080007ac                USART2_IRQHandler
+                0x080007ac                CAN0_EWMC_IRQHandler
+                0x080007ac                USBD_LP_CAN0_RX0_IRQHandler
+                0x080007ac                BusFault_Handler
+                0x080007ac                USART1_IRQHandler
+                0x080007ac                I2C1_ER_IRQHandler
+                0x080007ac                FMC_IRQHandler
+                0x080007ac                DMA0_Channel4_IRQHandler
+ *fill*         0x080007ae        0x2 
+ .text.Reset_Handler
+                0x080007b0       0x44 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Startup_startup_gd32f103cbt6.o
+                0x080007b0                Reset_Handler
+ .text.short_delay
+                0x080007f4       0x1a C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_board.o
+ *fill*         0x0800080e        0x2 
+ .text.i2c_clear_error_flags
+                0x08000810       0x9c C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_board.o
+ .text.i2c_abort_transfer
+                0x080008ac       0x1c C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_board.o
+ .text.i2c_wait_flag.constprop.0
+                0x080008c8       0x88 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_board.o
+ .text.board_init
+                0x08000950      0x224 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_board.o
+                0x08000950                board_init
+ .text.board_millis
+                0x08000b74        0xc C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_board.o
+                0x08000b74                board_millis
+ .text.board_delay_ms
+                0x08000b80       0x14 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_board.o
+                0x08000b80                board_delay_ms
+ .text.board_i2c_device_ready
+                0x08000b94       0x64 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_board.o
+                0x08000b94                board_i2c_device_ready
+ .text.board_i2c_mem_write
+                0x08000bf8       0xb4 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_board.o
+                0x08000bf8                board_i2c_mem_write
+ .text.board_i2c_mem_read
+                0x08000cac      0x118 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_board.o
+                0x08000cac                board_i2c_mem_read
+ .text.board_encoder_get
+                0x08000dc4        0xe C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_board.o
+                0x08000dc4                board_encoder_get
+ .text.board_encoder_set
+                0x08000dd2        0xa C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_board.o
+                0x08000dd2                board_encoder_set
+ .text.board_button_pressed
+                0x08000ddc       0x18 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_board.o
+                0x08000ddc                board_button_pressed
+ .text.SysTick_Handler
+                0x08000df4       0x10 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_board.o
+                0x08000df4                SysTick_Handler
+ .text.startup.main
+                0x08000e04      0x5e0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_main.o
+                0x08000e04                main
+ .text.TIMER2_IRQHandler
+                0x080013e4       0x28 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_main.o
+                0x080013e4                TIMER2_IRQHandler
+ .text.ssd1306_WriteCommand
+                0x0800140c       0x2c C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306.o
+                0x0800140c                ssd1306_WriteCommand
+ .text.ssd1306_WriteData
+                0x08001438       0x24 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306.o
+                0x08001438                ssd1306_WriteData
+ .text.ssd1306_Fill
+                0x0800145c       0x18 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306.o
+                0x0800145c                ssd1306_Fill
+ .text.ssd1306_UpdateScreen
+                0x08001474       0x3c C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306.o
+                0x08001474                ssd1306_UpdateScreen
+ .text.ssd1306_DrawPixel
+                0x080014b0       0x30 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306.o
+                0x080014b0                ssd1306_DrawPixel
+ .text.ssd1306_WriteChar
+                0x080014e0       0xb8 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306.o
+                0x080014e0                ssd1306_WriteChar
+ .text.ssd1306_WriteString
+                0x08001598       0x2c C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306.o
+                0x08001598                ssd1306_WriteString
+ .text.ssd1306_SetCursor
+                0x080015c4        0xc C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306.o
+                0x080015c4                ssd1306_SetCursor
+ .text.ssd1306_Line
+                0x080015d0       0x88 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306.o
+                0x080015d0                ssd1306_Line
+ .text.ssd1306_DrawRectangle
+                0x08001658       0x48 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306.o
+                0x08001658                ssd1306_DrawRectangle
+ .text.ssd1306_FillRectangle
+                0x080016a0       0x54 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306.o
+                0x080016a0                ssd1306_FillRectangle
+ .text.ssd1306_SetContrast
+                0x080016f4       0x14 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306.o
+                0x080016f4                ssd1306_SetContrast
+ .text.ssd1306_SetDisplayOn
+                0x08001708       0x18 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306.o
+                0x08001708                ssd1306_SetDisplayOn
+ .text.ssd1306_Init
+                0x08001720      0x100 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306.o
+                0x08001720                ssd1306_Init
+ .text.SystemInit
+                0x08001820      0x114 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_CMSIS_Device_GD_GD32F10x_Source_system_gd32f10x.o
+                0x08001820                SystemInit
+ .text.SystemCoreClockUpdate
+                0x08001934       0x90 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_CMSIS_Device_GD_GD32F10x_Source_system_gd32f10x.o
+                0x08001934                SystemCoreClockUpdate
+ .text.gpio_init
+                0x080019c4       0x90 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_gpio.o
+                0x080019c4                gpio_init
+ .text.gpio_bit_set
+                0x08001a54        0x4 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_gpio.o
+                0x08001a54                gpio_bit_set
+ .text.gpio_bit_reset
+                0x08001a58        0x4 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_gpio.o
+                0x08001a58                gpio_bit_reset
+ .text.gpio_input_bit_get
+                0x08001a5c        0xc C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_gpio.o
+                0x08001a5c                gpio_input_bit_get
+ .text.i2c_deinit
+                0x08001a68       0x38 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_i2c.o
+                0x08001a68                i2c_deinit
+ .text.i2c_clock_config
+                0x08001aa0       0xc0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_i2c.o
+                0x08001aa0                i2c_clock_config
+ .text.i2c_mode_addr_config
+                0x08001b60       0x16 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_i2c.o
+                0x08001b60                i2c_mode_addr_config
+ .text.i2c_ack_config
+                0x08001b76       0x12 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_i2c.o
+                0x08001b76                i2c_ack_config
+ .text.i2c_master_addressing
+                0x08001b88       0x10 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_i2c.o
+                0x08001b88                i2c_master_addressing
+ .text.i2c_enable
+                0x08001b98        0xa C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_i2c.o
+                0x08001b98                i2c_enable
+ .text.i2c_disable
+                0x08001ba2        0xa C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_i2c.o
+                0x08001ba2                i2c_disable
+ .text.i2c_start_on_bus
+                0x08001bac        0xa C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_i2c.o
+                0x08001bac                i2c_start_on_bus
+ .text.i2c_stop_on_bus
+                0x08001bb6        0xa C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_i2c.o
+                0x08001bb6                i2c_stop_on_bus
+ .text.i2c_data_transmit
+                0x08001bc0        0x4 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_i2c.o
+                0x08001bc0                i2c_data_transmit
+ .text.i2c_data_receive
+                0x08001bc4        0x6 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_i2c.o
+                0x08001bc4                i2c_data_receive
+ .text.i2c_flag_get
+                0x08001bca       0x10 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_i2c.o
+                0x08001bca                i2c_flag_get
+ .text.i2c_flag_clear
+                0x08001bda       0x24 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_i2c.o
+                0x08001bda                i2c_flag_clear
+ *fill*         0x08001bfe        0x2 
+ .text.nvic_priority_group_set
+                0x08001c00       0x14 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_misc.o
+                0x08001c00                nvic_priority_group_set
+ .text.nvic_irq_enable
+                0x08001c14       0x84 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_misc.o
+                0x08001c14                nvic_irq_enable
+ .text.nvic_vector_table_set
+                0x08001c98       0x18 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_misc.o
+                0x08001c98                nvic_vector_table_set
+ .text.rcu_periph_clock_enable
+                0x08001cb0       0x1a C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_rcu.o
+                0x08001cb0                rcu_periph_clock_enable
+ .text.rcu_periph_clock_disable
+                0x08001cca       0x1c C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_rcu.o
+                0x08001cca                rcu_periph_clock_disable
+ .text.rcu_periph_reset_enable
+                0x08001ce6        0x4 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_rcu.o
+                0x08001ce6                rcu_periph_reset_enable
+ .text.rcu_periph_reset_disable
+                0x08001cea        0x4 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_rcu.o
+                0x08001cea                rcu_periph_reset_disable
+ *fill*         0x08001cee        0x2 
+ .text.rcu_clock_freq_get
+                0x08001cf0       0xd0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_rcu.o
+                0x08001cf0                rcu_clock_freq_get
+ .text.timer_deinit
+                0x08001dc0       0xc4 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+                0x08001dc0                timer_deinit
+ .text.timer_struct_para_init
+                0x08001e84       0x12 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+                0x08001e84                timer_struct_para_init
+ *fill*         0x08001e96        0x2 
+ .text.timer_init
+                0x08001e98       0xa8 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+                0x08001e98                timer_init
+ .text.timer_enable
+                0x08001f40        0xa C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+                0x08001f40                timer_enable
+ .text.timer_counter_value_config
+                0x08001f4a        0x4 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+                0x08001f4a                timer_counter_value_config
+ .text.timer_counter_read
+                0x08001f4e        0x4 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+                0x08001f4e                timer_counter_read
+ .text.timer_channel_input_struct_para_init
+                0x08001f52        0xe C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+                0x08001f52                timer_channel_input_struct_para_init
+ .text.timer_channel_input_capture_prescaler_config
+                0x08001f60       0x4c C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+                0x08001f60                timer_channel_input_capture_prescaler_config
+ .text.timer_input_capture_config
+                0x08001fac      0x128 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+                0x08001fac                timer_input_capture_config
+ .text.timer_quadrature_decoder_mode_config
+                0x080020d4       0x44 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+                0x080020d4                timer_quadrature_decoder_mode_config
+ .text.timer_interrupt_enable
+                0x08002118        0x8 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+                0x08002118                timer_interrupt_enable
+ .text.timer_interrupt_flag_get
+                0x08002120       0x18 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+                0x08002120                timer_interrupt_flag_get
+ .text.timer_interrupt_flag_clear
+                0x08002138        0x6 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+                0x08002138                timer_interrupt_flag_clear
+ *fill*         0x0800213e        0x2 
+ .text.sinf     0x08002140       0x68 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_sin.o)
+                0x08002140                sinf
+ .text.__kernel_cosf
+                0x080021a8      0x194 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-kf_cos.o)
+                0x080021a8                __kernel_cosf
+ .text.__kernel_sinf
+                0x0800233c       0xf4 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-kf_sin.o)
+                0x0800233c                __kernel_sinf
+ .text.__ieee754_rem_pio2f
+                0x08002430      0x320 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-ef_rem_pio2.o)
+                0x08002430                __ieee754_rem_pio2f
+ .text.fabsf    0x08002750        0x8 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_fabs.o)
+                0x08002750                fabsf
+ .text.__kernel_rem_pio2f
+                0x08002758      0x77c C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-kf_rem_pio2.o)
+                0x08002758                __kernel_rem_pio2f
+ .text.scalbnf  0x08002ed4       0xb4 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_scalbn.o)
+                0x08002ed4                scalbnf
+ .text.floorf   0x08002f88       0xa4 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_floor.o)
+                0x08002f88                floorf
+ .text.srand    0x0800302c       0x5c C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-rand.o)
+                0x0800302c                srand
+ .text.rand     0x08003088       0x7c C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-rand.o)
+                0x08003088                rand
+ .text.std      0x08003104       0x6c C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .text.stdio_exit_handler
+                0x08003170       0x18 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .text.cleanup_stdio
+                0x08003188       0x40 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .text.global_stdio_init.part.0
+                0x080031c8       0x40 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .text.__sfp_lock_acquire
+                0x08003208        0xc C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+                0x08003208                __sfp_lock_acquire
+ .text.__sfp_lock_release
+                0x08003214        0xc C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+                0x08003214                __sfp_lock_release
+ .text.__sinit  0x08003220       0x30 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+                0x08003220                __sinit
+ .text._fwalk_sglue
+                0x08003250       0x3a C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fwalk.o)
+                0x08003250                _fwalk_sglue
+ .text.__sread  0x0800328a       0x22 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o)
+                0x0800328a                __sread
+ .text.__swrite
+                0x080032ac       0x38 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o)
+                0x080032ac                __swrite
+ .text.__sseek  0x080032e4       0x26 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o)
+                0x080032e4                __sseek
+ .text.__sclose
+                0x0800330a        0x8 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o)
+                0x0800330a                __sclose
+ .text.memset   0x08003312       0x10 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memset.o)
+                0x08003312                memset
+ *fill*         0x08003322        0x2 
+ .text._close_r
+                0x08003324       0x20 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-closer.o)
+                0x08003324                _close_r
+ .text._lseek_r
+                0x08003344       0x24 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lseekr.o)
+                0x08003344                _lseek_r
+ .text._read_r  0x08003368       0x24 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-readr.o)
+                0x08003368                _read_r
+ .text._write_r
+                0x0800338c       0x24 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-writer.o)
+                0x0800338c                _write_r
+ .text.__retarget_lock_init_recursive
+                0x080033b0        0x2 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+                0x080033b0                __retarget_lock_init_recursive
+ .text.__retarget_lock_acquire_recursive
+                0x080033b2        0x2 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+                0x080033b2                __retarget_lock_acquire_recursive
+ .text.__retarget_lock_release_recursive
+                0x080033b4        0x2 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+                0x080033b4                __retarget_lock_release_recursive
+ *fill*         0x080033b6        0x2 
+ .text.__assert_func
+                0x080033b8       0x3c C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-assert.o)
+                0x080033b8                __assert_func
+ .text._free_r  0x080033f4       0x94 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-freer.o)
+                0x080033f4                _free_r
+ .text.malloc   0x08003488       0x10 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-malloc.o)
+                0x08003488                malloc
+ .text.sbrk_aligned
+                0x08003498       0x44 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mallocr.o)
+ .text._malloc_r
+                0x080034dc       0xf8 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mallocr.o)
+                0x080034dc                _malloc_r
+ .text.__malloc_lock
+                0x080035d4        0xc C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mlock.o)
+                0x080035d4                __malloc_lock
+ .text.__malloc_unlock
+                0x080035e0        0xc C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mlock.o)
+                0x080035e0                __malloc_unlock
+ .text.__sflush_r
+                0x080035ec       0xf8 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fflush.o)
+                0x080035ec                __sflush_r
+ .text._fflush_r
+                0x080036e4       0x50 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fflush.o)
+                0x080036e4                _fflush_r
+ .text.fprintf  0x08003734       0x24 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fprintf.o)
+                0x08003734                fiprintf
+                0x08003734                fprintf
+ .text._sbrk_r  0x08003758       0x20 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-sbrkr.o)
+                0x08003758                _sbrk_r
+ .text.abort    0x08003778        0xe C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-abort.o)
+                0x08003778                abort
+ .text.__sfputc_r
+                0x08003786       0x2a C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-nano-vfprintf.o)
+ .text.__sfputs_r
+                0x080037b0       0x24 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-nano-vfprintf.o)
+                0x080037b0                __sfputs_r
+ .text._vfprintf_r
+                0x080037d4      0x228 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-nano-vfprintf.o)
+                0x080037d4                _vfprintf_r
+                0x080037d4                _vfiprintf_r
+ .text._printf_common
+                0x080039fc       0xea C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-nano-vfprintf_i.o)
+                0x080039fc                _printf_common
+ *fill*         0x08003ae6        0x2 
+ .text._printf_i
+                0x08003ae8      0x254 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-nano-vfprintf_i.o)
+                0x08003ae8                _printf_i
+ .text.__swbuf_r
+                0x08003d3c       0x7a C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-wbuf.o)
+                0x08003d3c                __swbuf_r
+ *fill*         0x08003db6        0x2 
+ .text.__swsetup_r
+                0x08003db8       0xa8 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-wsetup.o)
+                0x08003db8                __swsetup_r
+ .text._raise_r
+                0x08003e60       0x50 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-signal.o)
+                0x08003e60                _raise_r
+ .text.raise    0x08003eb0       0x10 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-signal.o)
+                0x08003eb0                raise
+ .text._kill_r  0x08003ec0       0x24 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-signalr.o)
+                0x08003ec0                _kill_r
+ .text._getpid_r
+                0x08003ee4        0x4 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-signalr.o)
+                0x08003ee4                _getpid_r
+ .text.memchr   0x08003ee8       0x1c C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memchr-stub.o)
+                0x08003ee8                memchr
+ .text.__swhatbuf_r
+                0x08003f04       0x48 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-makebuf.o)
+                0x08003f04                __swhatbuf_r
+ .text.__smakebuf_r
+                0x08003f4c       0x72 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-makebuf.o)
+                0x08003f4c                __smakebuf_r
+ *fill*         0x08003fbe        0x2 
+ .text._fstat_r
+                0x08003fc0       0x24 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fstatr.o)
+                0x08003fc0                _fstat_r
+ .text._isatty_r
+                0x08003fe4       0x20 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-isattyr.o)
+                0x08003fe4                _isatty_r
+ .text._close   0x08004004       0x10 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(close.o)
+                0x08004004                _close
+ .text._fstat   0x08004014       0x10 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(fstat.o)
+                0x08004014                _fstat
+ .text._getpid  0x08004024       0x10 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(getpid.o)
+                0x08004024                _getpid
+ .text._isatty  0x08004034       0x10 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(isatty.o)
+                0x08004034                _isatty
+ .text._kill    0x08004044       0x10 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(kill.o)
+                0x08004044                _kill
+ .text._lseek   0x08004054       0x10 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(lseek.o)
+                0x08004054                _lseek
+ .text._read    0x08004064       0x10 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(read.o)
+                0x08004064                _read
+ .text._sbrk    0x08004074       0x1c C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(sbrk.o)
+                0x08004074                _sbrk
+ .text._write   0x08004090       0x10 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(write.o)
+                0x08004090                _write
+ .text._exit    0x080040a0        0x4 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(_exit.o)
+                0x080040a0                _exit
+ *(.glue_7)
+ .glue_7        0x080040a4        0x0 linker stubs
+ *(.glue_7t)
+ .glue_7t       0x080040a4        0x0 linker stubs
+ *(.eh_frame)
+ .eh_frame      0x080040a4        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp/crtbegin.o
+ *(.init)
+ .init          0x080040a4        0x4 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp/crti.o
+                0x080040a4                _init
+ .init          0x080040a8        0x8 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp/crtn.o
+ *(.fini)
+ .fini          0x080040b0        0x4 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp/crti.o
+                0x080040b0                _fini
+ .fini          0x080040b4        0x8 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp/crtn.o
+                0x080040bc                        . = ALIGN (0x4)
+                0x080040bc                        _etext = .
+
+.vfp11_veneer   0x080040bc        0x0
+ .vfp11_veneer  0x080040bc        0x0 linker stubs
+
+.v4_bx          0x080040bc        0x0
+ .v4_bx         0x080040bc        0x0 linker stubs
+
+.iplt           0x080040bc        0x0
+ .iplt          0x080040bc        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp/crtbegin.o
+
+.rodata         0x080040bc      0xc58
+                0x080040bc                        . = ALIGN (0x4)
+ *(.rodata)
+ .rodata        0x080040bc       0x10 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_CMSIS_Device_GD_GD32F10x_Source_system_gd32f10x.o
+ .rodata        0x080040cc       0x18 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_rcu.o
+ *(.rodata*)
+ .rodata.main.str1.1
+                0x080040e4       0xe8 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_main.o
+                                  0x9 (size before relaxing)
+ .rodata.Font_7x10
+                0x080041cc        0xc C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306_fonts.o
+                0x080041cc                Font_7x10
+ .rodata.Font7x10
+                0x080041d8      0x76c C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306_fonts.o
+ .rodata.npio2_hw
+                0x08004944       0x80 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-ef_rem_pio2.o)
+ .rodata.two_over_pi
+                0x080049c4      0x318 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-ef_rem_pio2.o)
+ .rodata.PIo2   0x08004cdc       0x2c C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-kf_rem_pio2.o)
+ .rodata.init_jk
+                0x08004d08        0xc C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-kf_rem_pio2.o)
+ .rodata.srand.str1.1
+                0x08004d14        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-rand.o)
+                                 0x70 (size before relaxing)
+ .rodata.__assert_func.str1.1
+                0x08004d14        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-assert.o)
+                                 0x3d (size before relaxing)
+ .rodata._vfprintf_r.str1.1
+                0x08004d14        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-nano-vfprintf.o)
+                                 0x11 (size before relaxing)
+ .rodata._printf_i.str1.1
+                0x08004d14        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-nano-vfprintf_i.o)
+                                 0x22 (size before relaxing)
+                0x08004d14                        . = ALIGN (0x4)
+
+.rel.dyn        0x08004d14        0x0
+ .rel.iplt      0x08004d14        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp/crtbegin.o
+
+.ARM.extab
+ *(.ARM.extab* .gnu.linkonce.armextab.*)
+
+.ARM            0x08004d14        0x0
+                0x08004d14                        __exidx_start = .
+ *(.ARM.exidx*)
+                0x08004d14                        __exidx_end = .
+
+.preinit_array  0x08004d14        0x0
+                0x08004d14                        PROVIDE (__preinit_array_start = .)
+ *(.preinit_array*)
+                0x08004d14                        PROVIDE (__preinit_array_end = .)
+
+.init_array     0x08004d14        0x4
+                0x08004d14                        PROVIDE (__init_array_start = .)
+ *(SORT_BY_NAME(.init_array.*))
+ *(.init_array*)
+ .init_array    0x08004d14        0x4 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp/crtbegin.o
+                0x08004d18                        PROVIDE (__init_array_end = .)
+
+.fini_array     0x08004d18        0x4
+                [!provide]                        PROVIDE (__fini_array_start = .)
+ *(SORT_BY_NAME(.fini_array.*))
+ *(.fini_array*)
+ .fini_array    0x08004d18        0x4 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp/crtbegin.o
+                [!provide]                        PROVIDE (__fini_array_end = .)
+                0x08004d1c                        _sidata = LOADADDR (.data)
+
+.data           0x20000000       0x64 load address 0x08004d1c
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        _sdata = .
+ *(.data)
+ *(.data*)
+ .data.num_active_flakes
+                0x20000000        0x1 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_main.o
+ .data.SSD1306_I2C_Address
+                0x20000001        0x1 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306.o
+ *fill*         0x20000002        0x2 
+ .data.SystemCoreClock
+                0x20000004        0x4 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_CMSIS_Device_GD_GD32F10x_Source_system_gd32f10x.o
+                0x20000004                SystemCoreClock
+ .data.__sglue  0x20000008        0xc C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+                0x20000008                __sglue
+ .data._impure_ptr
+                0x20000014        0x4 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-impure.o)
+                0x20000014                _impure_ptr
+ .data._impure_data
+                0x20000018       0x4c C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-impure.o)
+                0x20000018                _impure_data
+                0x20000064                        . = ALIGN (0x4)
+                0x20000064                        _edata = .
+
+.tm_clone_table
+                0x20000064        0x0 load address 0x08004d80
+ .tm_clone_table
+                0x20000064        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp/crtbegin.o
+ .tm_clone_table
+                0x20000064        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp/crtend.o
+
+.igot.plt       0x20000064        0x0 load address 0x08004d80
+ .igot.plt      0x20000064        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp/crtbegin.o
+
+.bss            0x20000064      0xbd4 load address 0x08004d80
+                0x20000064                        . = ALIGN (0x4)
+                0x20000064                        _sbss = .
+ *(.bss)
+ *(.bss*)
+ .bss.completed.1
+                0x20000064        0x1 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp/crtbegin.o
+ *fill*         0x20000065        0x3 
+ .bss.object.0  0x20000068       0x18 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp/crtbegin.o
+ .bss.tick_ms   0x20000080        0x4 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_board.o
+ .bss.last_shake.0
+                0x20000084        0x4 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_main.o
+ .bss.update_flag
+                0x20000088        0x1 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_main.o
+                0x20000088                update_flag
+ *fill*         0x20000089        0x1 
+ .bss.accel_x_prev
+                0x2000008a        0x2 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_main.o
+ .bss.gyro_z    0x2000008c        0x2 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_main.o
+ .bss.gyro_y    0x2000008e        0x2 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_main.o
+ .bss.gyro_x    0x20000090        0x2 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_main.o
+ .bss.accel_x   0x20000092        0x2 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_main.o
+ .bss.shake_detected
+                0x20000094        0x1 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_main.o
+ *fill*         0x20000095        0x3 
+ .bss.wind_offset
+                0x20000098        0x4 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_main.o
+ .bss.snow_type
+                0x2000009c        0x1 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_main.o
+ *fill*         0x2000009d        0x3 
+ .bss.snowflakes
+                0x200000a0      0x640 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_main.o
+ .bss.SSD1306   0x200006e0        0x6 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306.o
+ .bss.SSD1306_Buffer
+                0x200006e6      0x400 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306.o
+ .bss.SSD1306_I2C_Error
+                0x20000ae6        0x1 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306.o
+ *fill*         0x20000ae7        0x1 
+ .bss.__sf      0x20000ae8      0x138 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+                0x20000ae8                __sf
+ .bss.__stdio_exit_handler
+                0x20000c20        0x4 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+                0x20000c20                __stdio_exit_handler
+ .bss.errno     0x20000c24        0x4 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-reent.o)
+                0x20000c24                errno
+ .bss.__lock___malloc_recursive_mutex
+                0x20000c28        0x1 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+                0x20000c28                __lock___malloc_recursive_mutex
+ .bss.__lock___sfp_recursive_mutex
+                0x20000c29        0x1 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+                0x20000c29                __lock___sfp_recursive_mutex
+ *fill*         0x20000c2a        0x2 
+ .bss.__malloc_sbrk_start
+                0x20000c2c        0x4 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mallocr.o)
+                0x20000c2c                __malloc_sbrk_start
+ .bss.__malloc_free_list
+                0x20000c30        0x4 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mallocr.o)
+                0x20000c30                __malloc_free_list
+ .bss.heap_end.0
+                0x20000c34        0x4 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(sbrk.o)
+ *(COMMON)
+                0x20000c38                        . = ALIGN (0x4)
+                0x20000c38                        _ebss = .
+
+._user_heap_stack
+                0x20000c38      0x600 load address 0x08004d80
+                0x20000c38                        . = ALIGN (0x8)
+                0x20000c38                        PROVIDE (end = .)
+                [!provide]                        PROVIDE (_end = .)
+                0x20000e38                        . = (. + _Min_Heap_Size)
+ *fill*         0x20000c38      0x200 
+                0x20001238                        . = (. + _Min_Stack_Size)
+ *fill*         0x20000e38      0x400 
+                0x20001238                        . = ALIGN (0x8)
+
+/DISCARD/
+ libc.a(*)
+ libm.a(*)
+ libgcc.a(*)
+
+.ARM.attributes
+                0x00000000       0x29
+ *(.ARM.attributes)
+ .ARM.attributes
+                0x00000000       0x1d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp/crti.o
+ .ARM.attributes
+                0x0000001d       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp/crtbegin.o
+ .ARM.attributes
+                0x0000004a       0x2d C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Startup_startup_gd32f103cbt6.o
+ .ARM.attributes
+                0x00000077       0x2d C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_board.o
+ .ARM.attributes
+                0x000000a4       0x2d C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_main.o
+ .ARM.attributes
+                0x000000d1       0x2d C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306.o
+ .ARM.attributes
+                0x000000fe       0x2d C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306_fonts.o
+ .ARM.attributes
+                0x0000012b       0x2d C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_CMSIS_Device_GD_GD32F10x_Source_system_gd32f10x.o
+ .ARM.attributes
+                0x00000158       0x2d C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_gpio.o
+ .ARM.attributes
+                0x00000185       0x2d C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_i2c.o
+ .ARM.attributes
+                0x000001b2       0x2d C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_misc.o
+ .ARM.attributes
+                0x000001df       0x2d C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_rcu.o
+ .ARM.attributes
+                0x0000020c       0x2d C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+ .ARM.attributes
+                0x00000239       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_sin.o)
+ .ARM.attributes
+                0x00000266       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-kf_cos.o)
+ .ARM.attributes
+                0x00000293       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-kf_sin.o)
+ .ARM.attributes
+                0x000002c0       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-ef_rem_pio2.o)
+ .ARM.attributes
+                0x000002ed       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_fabs.o)
+ .ARM.attributes
+                0x0000031a       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-kf_rem_pio2.o)
+ .ARM.attributes
+                0x00000347       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_scalbn.o)
+ .ARM.attributes
+                0x00000374       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_floor.o)
+ .ARM.attributes
+                0x000003a1       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-rand.o)
+ .ARM.attributes
+                0x000003ce       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .ARM.attributes
+                0x000003fb       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fwalk.o)
+ .ARM.attributes
+                0x00000428       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o)
+ .ARM.attributes
+                0x00000455       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memset.o)
+ .ARM.attributes
+                0x00000482       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-closer.o)
+ .ARM.attributes
+                0x000004af       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-reent.o)
+ .ARM.attributes
+                0x000004dc       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-impure.o)
+ .ARM.attributes
+                0x00000509       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lseekr.o)
+ .ARM.attributes
+                0x00000536       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-readr.o)
+ .ARM.attributes
+                0x00000563       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-writer.o)
+ .ARM.attributes
+                0x00000590       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .ARM.attributes
+                0x000005bd       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-assert.o)
+ .ARM.attributes
+                0x000005ea       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-freer.o)
+ .ARM.attributes
+                0x00000617       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-malloc.o)
+ .ARM.attributes
+                0x00000644       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mallocr.o)
+ .ARM.attributes
+                0x00000671       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mlock.o)
+ .ARM.attributes
+                0x0000069e       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fflush.o)
+ .ARM.attributes
+                0x000006cb       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fprintf.o)
+ .ARM.attributes
+                0x000006f8       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-sbrkr.o)
+ .ARM.attributes
+                0x00000725       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-abort.o)
+ .ARM.attributes
+                0x00000752       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-nano-vfprintf.o)
+ .ARM.attributes
+                0x0000077f       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-nano-vfprintf_i.o)
+ .ARM.attributes
+                0x000007ac       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-wbuf.o)
+ .ARM.attributes
+                0x000007d9       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-wsetup.o)
+ .ARM.attributes
+                0x00000806       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-signal.o)
+ .ARM.attributes
+                0x00000833       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-signalr.o)
+ .ARM.attributes
+                0x00000860       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memchr-stub.o)
+ .ARM.attributes
+                0x0000088d       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-makebuf.o)
+ .ARM.attributes
+                0x000008ba       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fstatr.o)
+ .ARM.attributes
+                0x000008e7       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-isattyr.o)
+ .ARM.attributes
+                0x00000914       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(close.o)
+ .ARM.attributes
+                0x00000941       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(fstat.o)
+ .ARM.attributes
+                0x0000096e       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(getpid.o)
+ .ARM.attributes
+                0x0000099b       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(isatty.o)
+ .ARM.attributes
+                0x000009c8       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(kill.o)
+ .ARM.attributes
+                0x000009f5       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(lseek.o)
+ .ARM.attributes
+                0x00000a22       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(read.o)
+ .ARM.attributes
+                0x00000a4f       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(sbrk.o)
+ .ARM.attributes
+                0x00000a7c       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(write.o)
+ .ARM.attributes
+                0x00000aa9       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(_exit.o)
+ .ARM.attributes
+                0x00000ad6       0x1d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a(_arm_addsubsf3.o)
+ .ARM.attributes
+                0x00000af3       0x1d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a(_arm_muldivsf3.o)
+ .ARM.attributes
+                0x00000b10       0x1d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a(_arm_cmpsf2.o)
+ .ARM.attributes
+                0x00000b2d       0x1d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a(_arm_fixsfsi.o)
+ .ARM.attributes
+                0x00000b4a       0x1d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a(_arm_fixunssfsi.o)
+ .ARM.attributes
+                0x00000b67       0x2d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp/crtend.o
+ .ARM.attributes
+                0x00000b94       0x1d C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp/crtn.o
+OUTPUT(C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\GD32F103CBT6_SNOWFALL.elf elf32-littlearm)
+LOAD linker stubs
+LOAD C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc.a
+LOAD C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a
+LOAD C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a
+
+.comment        0x00000000       0x45
+ .comment       0x00000000       0x45 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Startup_startup_gd32f103cbt6.o
+                                 0x46 (size before relaxing)
+ .comment       0x00000045        0x0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_board.o
+                                 0x46 (size before relaxing)
+ .comment       0x00000045        0x0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_main.o
+                                 0x46 (size before relaxing)
+ .comment       0x00000045        0x0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306.o
+                                 0x46 (size before relaxing)
+ .comment       0x00000045        0x0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Core_Src_ssd1306_fonts.o
+                                 0x46 (size before relaxing)
+ .comment       0x00000045        0x0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_CMSIS_Device_GD_GD32F10x_Source_system_gd32f10x.o
+                                 0x46 (size before relaxing)
+ .comment       0x00000045        0x0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_gpio.o
+                                 0x46 (size before relaxing)
+ .comment       0x00000045        0x0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_i2c.o
+                                 0x46 (size before relaxing)
+ .comment       0x00000045        0x0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_misc.o
+                                 0x46 (size before relaxing)
+ .comment       0x00000045        0x0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_rcu.o
+                                 0x46 (size before relaxing)
+ .comment       0x00000045        0x0 C:\Users\Xijk\Documents\Codex\2026-05-18\files-mentioned-by-the-user-407\GD32F103CBT6_SNOWFALL\build\obj\Drivers_GD32F10x_standard_peripheral_Source_gd32f10x_timer.o
+                                 0x46 (size before relaxing)
+
+.debug_frame    0x00000000      0xe60
+ .debug_frame   0x00000000       0x38 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_sin.o)
+ .debug_frame   0x00000038       0x48 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-kf_cos.o)
+ .debug_frame   0x00000080       0x44 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-kf_sin.o)
+ .debug_frame   0x000000c4       0x58 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-ef_rem_pio2.o)
+ .debug_frame   0x0000011c       0x20 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_fabs.o)
+ .debug_frame   0x0000013c       0x50 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-kf_rem_pio2.o)
+ .debug_frame   0x0000018c       0x34 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_scalbn.o)
+ .debug_frame   0x000001c0       0x40 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a(libm_a-sf_floor.o)
+ .debug_frame   0x00000200       0x44 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-rand.o)
+ .debug_frame   0x00000244      0x144 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-findfp.o)
+ .debug_frame   0x00000388       0x34 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fwalk.o)
+ .debug_frame   0x000003bc       0x88 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-stdio.o)
+ .debug_frame   0x00000444       0x20 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memset.o)
+ .debug_frame   0x00000464       0x2c C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-closer.o)
+ .debug_frame   0x00000490       0x38 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-reent.o)
+ .debug_frame   0x000004c8       0x2c C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lseekr.o)
+ .debug_frame   0x000004f4       0x2c C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-readr.o)
+ .debug_frame   0x00000520       0x2c C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-writer.o)
+ .debug_frame   0x0000054c       0xb0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-lock.o)
+ .debug_frame   0x000005fc       0x40 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-assert.o)
+ .debug_frame   0x0000063c       0x38 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-freer.o)
+ .debug_frame   0x00000674       0x30 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-malloc.o)
+ .debug_frame   0x000006a4       0x50 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mallocr.o)
+ .debug_frame   0x000006f4       0x30 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-mlock.o)
+ .debug_frame   0x00000724       0x5c C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fflush.o)
+ .debug_frame   0x00000780       0x64 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fprintf.o)
+ .debug_frame   0x000007e4       0x2c C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-sbrkr.o)
+ .debug_frame   0x00000810       0x28 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-abort.o)
+ .debug_frame   0x00000838       0xa8 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-nano-vfprintf.o)
+ .debug_frame   0x000008e0       0x60 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-nano-vfprintf_i.o)
+ .debug_frame   0x00000940       0x40 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-wbuf.o)
+ .debug_frame   0x00000980       0x2c C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-wsetup.o)
+ .debug_frame   0x000009ac       0xcc C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-signal.o)
+ .debug_frame   0x00000a78       0x3c C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-signalr.o)
+ .debug_frame   0x00000ab4       0x28 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-memchr-stub.o)
+ .debug_frame   0x00000adc       0x58 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-makebuf.o)
+ .debug_frame   0x00000b34       0x2c C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-fstatr.o)
+ .debug_frame   0x00000b60       0x2c C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc_nano.a(libc_a-isattyr.o)
+ .debug_frame   0x00000b8c       0x20 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(close.o)
+ .debug_frame   0x00000bac       0x20 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(fstat.o)
+ .debug_frame   0x00000bcc       0x20 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(getpid.o)
+ .debug_frame   0x00000bec       0x20 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(isatty.o)
+ .debug_frame   0x00000c0c       0x20 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(kill.o)
+ .debug_frame   0x00000c2c       0x20 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(lseek.o)
+ .debug_frame   0x00000c4c       0x20 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(read.o)
+ .debug_frame   0x00000c6c       0x20 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(sbrk.o)
+ .debug_frame   0x00000c8c       0x20 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(write.o)
+ .debug_frame   0x00000cac       0x20 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libnosys.a(_exit.o)
+ .debug_frame   0x00000ccc       0x4c C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a(_arm_addsubsf3.o)
+ .debug_frame   0x00000d18       0x38 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a(_arm_muldivsf3.o)
+ .debug_frame   0x00000d50       0xc8 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a(_arm_cmpsf2.o)
+ .debug_frame   0x00000e18       0x24 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a(_arm_fixsfsi.o)
+ .debug_frame   0x00000e3c       0x24 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a(_arm_fixunssfsi.o)
+
+.debug_line_str
+                0x00000000       0xca
+ .debug_line_str
+                0x00000000       0xca C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a(_arm_addsubsf3.o)
+ .debug_line_str
+                0x000000ca        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a(_arm_muldivsf3.o)
+                                 0xca (size before relaxing)
+ .debug_line_str
+                0x000000ca        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a(_arm_cmpsf2.o)
+                                 0xca (size before relaxing)
+ .debug_line_str
+                0x000000ca        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a(_arm_fixsfsi.o)
+                                 0xca (size before relaxing)
+ .debug_line_str
+                0x000000ca        0x0 C:/SysGCC/arm-eabi/bin/../lib/gcc/arm-none-eabi/15.2.1/thumb/v7-m/nofp\libgcc.a(_arm_fixunssfsi.o)
+                                 0xca (size before relaxing)
